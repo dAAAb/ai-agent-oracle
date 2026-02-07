@@ -1,0 +1,41 @@
+# Environment variables and secrets
+.env
+.env.*
+*.env
+secrets.yaml
+secrets.yml
+
+# Private keys
+*.pem
+*.key
+*.p12
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Go
+go.sum
+vendor/
+
+# Node
+node_modules/
+package-lock.json
+
+# Build artifacts
+bin/
+dist/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test coverage
+coverage.out
+*.cover
